@@ -156,8 +156,8 @@ Check the golden model, then the instruction-set program against it:
 cd chip && ../.venv/bin/python check_golden.py float && ../.venv/bin/python check_isa.py
 ```
 
-Run the chip in Verilator and compare its logits bit for bit. Four layers at small widths take about a minute
-per token. `24` layers runs the whole model, which takes hours per token at these widths:
+Run the chip in Verilator and compare its logits bit for bit. Four layers at small widths take a few minutes
+per token on a laptop. `24` layers runs the whole model, which takes hours per token at these widths:
 
 ```bash
 cd chip && ./run_sim.sh sim4w 4 785,6722,315 0 64 8 16 4

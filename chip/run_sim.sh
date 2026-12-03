@@ -4,7 +4,7 @@
 # usage: run_sim.sh OUTDIR LAYERS TOKENS NGEN RB K VW SW
 #   LAYERS  1..24 (24 = the whole model)       TOKENS  comma-separated prompt token ids
 #   NGEN    tokens the chip generates itself    RB K VW SW  hardware widths (see spec.md §7)
-# example: run_sim.sh sim4w 4 785,6722,315 0 64 8 16 4      (4 layers, ~1 min per token on a laptop)
+# example: run_sim.sh sim4w 4 785,6722,315 0 64 8 16 4      (4 layers, a few minutes per token on a laptop)
 #
 # Needs Verilator 5 on PATH (e.g. from oss-cad-suite) and the Python venv from the README.
 set -e
