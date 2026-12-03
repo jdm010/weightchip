@@ -1,0 +1,39 @@
+{
+ "original (float)": {
+  "ppl": 27.319236134306863,
+  "agree": 1.0,
+  "gen": [
+   " Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is",
+   "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        a, b = 0, 1",
+   " 100\u00b0C. If a 100 g sample of water is heated to 100\u00b0C, what is the heat energy required to raise the temperature of the water from "
+  ]
+ },
+ "software 4-bit per row, 16-bit activations": {
+  "ppl": 62.0165511471288,
+  "agree": 0.535591976516634,
+  "gen": [
+   " the capital of the world.\nThe capital of France is the capital of the world.\nThe capital of France is the capital of the world.\nThe capital of France is the capital of the",
+   "    \"\"\"\n    \u8fd4\u56de\u4e00\u4e2a\u6574\u6570\uff0c\u8868\u793a\u7b2c n \u4e2a\u6590\u6ce2\u683c\u7eb3\u6570\u7684\u548c\u3002\n    \"\"\"\n    return n * (n - 1)\n\n\nprint(fibonacci",
+   " 70\u00b0C. The temperature of the object is 70\u00b0C. The object is at 70\u00b0C. The object is at 70\u00b0C. The object is at 7"
+  ]
+ },
+ "software 4-bit groups of 128, 16-bit activations": {
+  "ppl": 37.80797163482005,
+  "agree": 0.6719667318982387,
+  "gen": [
+   " the capital of the\nA. United Kingdom\nB. United States\nC. United Kingdom\nD. United States\nC.\n\n<think>\n\n</think>\n\nThe capital of France is **Paris**.",
+   "    if n == 0:\n        return 0\n    if n == 1:\n        return 1\n    return fibonacci(n-1) + fibonacci(n-2)\n\n",
+   " 100\u00b0C. The specific heat of water is 4200 J/kg\u00b7\u00b0C. The specific heat of air is 1000 J/kg\u00b7\u00b0C."
+  ]
+ },
+ "software 4-bit groups of 32, 16-bit activations": {
+  "ppl": 33.973565889324256,
+  "agree": 0.7643101761252447,
+  "gen": [
+   " the capital of the\nA. 100\nB. 101\nC. 102\nD. 103\nE. 104\n\n",
+   "    if n < 0:\n        raise ValueError\n    if n == 0:\n        return 0\n    return n + fibonacci(n - 1)\n\ndef main():\n",
+   " 100\u00b0C. If the pressure is 101.325 kPa, what is the boiling point in degrees Celsius?\n\n<think>\nHere's a thinking process to solve"
+  ]
+ },
+ "tokens_evaluated": 8176
+}

@@ -1,0 +1,10 @@
+export DESIGN_NAME = wrap
+export DESIGN_NICKNAME = r64c1024
+export PLATFORM = asap7
+export VERILOG_FILES = /work/src/romblock.v /work/src/wrap.v
+export SDC_FILE = /work/constraint.sdc
+export CORE_UTILIZATION = 30
+export PLACE_DENSITY = 0.40
+export SYNTH_MEMORY_MAX_BITS = 1000000
+export SKIP_CTS_REPAIR_TIMING = 1
+export SKIP_INCREMENTAL_REPAIR = 1

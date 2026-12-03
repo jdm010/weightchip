@@ -1,0 +1,46 @@
+# Allowlist: only sources, small configs, results summaries and docs are tracked.
+# Model weights, datasets, simulation dumps and layout runs are regenerated (see README).
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+
+# Area experiments
+!/gen_block.py
+!/gen_rom.py
+!/rom/
+/rom/*
+!/rom/synth.sh
+!/rom/pnr.sh
+!/orfs/
+/orfs/*
+!/orfs/r32c1024/
+!/orfs/r64c1024/
+/orfs/*/*
+!/orfs/*/config.mk
+!/orfs/*/constraint.sdc
+
+# 4-bit quality and chat
+!/sim_chip.py
+!/sim_results.json
+!/sim_results_software.json
+!/chat.py
+
+# The chip
+!/chip/
+/chip/*
+!/chip/*.py
+/chip/dbg*.py
+!/chip/run_sim.sh
+!/chip/spec.md
+!/chip/rtl/
+!/chip/tests/
+/chip/tests/*
+!/chip/tests/*.py
+!/chip/tests/*.v
+
+!/docs/
+
+.DS_Store
+__pycache__/

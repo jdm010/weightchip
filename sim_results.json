@@ -1,0 +1,48 @@
+{
+ "original (float)": {
+  "ppl": 27.319236134306863,
+  "agree": 1.0,
+  "gen": [
+   " Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is",
+   "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        a, b = 0, 1",
+   " 100\u00b0C. If a 100 g sample of water is heated to 100\u00b0C, what is the heat energy required to raise the temperature of the water from "
+  ]
+ },
+ "cosim": "VECTORS 8 CHECKED 8 MISMATCHES 0",
+ "chip": {
+  "weights": 751894528,
+  "matmul_stages": 97,
+  "cycles_per_token": 99328,
+  "tokens_per_s_single_user": 10067.654639175258,
+  "lanes": 746560,
+  "logic_mm2": 55.75051944
+ },
+ "chip: 4-bit per row (current RTL)": {
+  "ppl": 63.81978115912549,
+  "agree": 0.5294765166340509,
+  "gen": [
+   " the capital of France, the capital of France, the capital of France, the capital of France, the capital of France, the capital of France, the capital of France, the capital of France,",
+   "    \"\"\"\n    \u8fd4\u56de\u4e00\u4e2a\u6574\u6570\uff0c\u8868\u793a\u7b2cn\u4e2a\u6590\u7eb3\u6570\u7684\u548c\u3002\n    \"\"\"\n    return n * (n - 1)\n\n\n# \u8fd4\u56de\u4e00\u4e2a\u6574\u6570\uff0c\u8868\u793a",
+   " 70\u00b0C. The temperature of the object is 20\u00b0C. The object is to be cooled by the object. The object is to be cooled by the object. The object is to"
+  ]
+ },
+ "chip: 4-bit, groups of 128": {
+  "ppl": 38.39620550676496,
+  "agree": 0.6637720156555773,
+  "gen": [
+   " the capital of the United States.\nThe capital of France is the capital of the United States.\nThe capital of France is the capital of the United States.\nThe capital of France is the",
+   "    if n == 0:\n        return 0\n    if n == 1:\n        return 1\n    return fibonacci(n-1) + fibonacci(n-2)\n\n",
+   " 100\u00b0C. If 50% of the water is in the form of ice, what is the maximum possible temperature of the water?\n\n<think>\nHere's a thought process to"
+  ]
+ },
+ "chip: 4-bit, groups of 32": {
+  "ppl": 34.67297698394175,
+  "agree": 0.7490215264187867,
+  "gen": [
+   " Paris. The capital of the United States is Washington D.C. The capital of the United Kingdom is London. The capital of the United States is Washington D.C. The capital of the United Kingdom is",
+   "    if n < 0:\n        raise ValueError\n    if n == 0:\n        return 0\n    if n == 1:\n        return 1\n    return",
+   " 100\u00b0C. If the pressure is 101.325 kPa, what is the boiling point?\n\n<think>\nHere's a thinking process that leads to the solution"
+  ]
+ },
+ "tokens_evaluated": 8176
+}
