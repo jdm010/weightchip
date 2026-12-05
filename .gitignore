@@ -26,6 +26,9 @@
 !/sim_results.json
 !/sim_results_software.json
 !/chat.py
+!/defects.py
+!/defects_report.py
+!/defects_results.json
 
 # The chip
 !/chip/

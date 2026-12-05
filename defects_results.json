@@ -1,0 +1,1632 @@
+{
+ "meta": {
+  "windows": 4,
+  "tokens": 2044,
+  "seeds": 2,
+  "weight_bits": 3007578112,
+  "scale_bits": 375947264,
+  "rows": 648256
+ },
+ "clean": {
+  "ppl": 30.184891748659776,
+  "answers": [
+   [
+    " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+    true
+   ],
+   [
+    " the capital of the\nA.\nB.\nC",
+    false
+   ],
+   [
+    " 100\u00b0C. The boiling point of water is",
+    true
+   ]
+  ],
+  "confident_share": 0.4936399217221135
+ },
+ "control": {
+  "ppl": 30.50042854354645,
+  "agree": 1.0
+ },
+ "code 1e-07": [
+  {
+   "changed": 163,
+   "ppl": 30.28027956962289,
+   "agree": 0.998017839444995,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure of the water",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 186,
+   "ppl": 30.462189582536496,
+   "agree": 0.9990089197224975,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  }
+ ],
+ "code 1e-06": [
+  {
+   "changed": 1547,
+   "ppl": 30.53236200765501,
+   "agree": 0.9990089197224975,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 1506,
+   "ppl": 30.25118049449948,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  }
+ ],
+ "code 1e-05": [
+  {
+   "changed": 15299,
+   "ppl": 30.474581134735317,
+   "agree": 0.9990089197224975,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nUnited Kingdom\nB",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 15235,
+   "ppl": 30.192624436100424,
+   "agree": 0.9970267591674926,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. What is the boiling point of",
+     true
+    ]
+   ]
+  }
+ ],
+ "code 0.0001": [
+  {
+   "changed": 150104,
+   "ppl": 30.290596310810205,
+   "agree": 0.998017839444995,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 149798,
+   "ppl": 30.546912814146502,
+   "agree": 0.998017839444995,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. The specific heat of water is",
+     true
+    ]
+   ]
+  }
+ ],
+ "code 0.001": [
+  {
+   "changed": 1500824,
+   "ppl": 32.23269124323232,
+   "agree": 0.9890981169474727,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA. United States\nB.",
+     false
+    ],
+    [
+     " 100\u00b0C. The specific heat of water is",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 1500531,
+   "ppl": 31.868605400546738,
+   "agree": 0.9861248761149654,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. The mass of the water is",
+     true
+    ]
+   ]
+  }
+ ],
+ "code 0.01": [
+  {
+   "changed": 14746242,
+   "ppl": 52.963632959262675,
+   "agree": 0.7750247770069376,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " Paris.\nThe capital of France is Paris.\nThe",
+     true
+    ],
+    [
+     " 100\u00b0C. What is the boiling point of",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 14744944,
+   "ppl": 54.440278522805656,
+   "agree": 0.7958374628344896,
+   "answers": [
+    [
+     " the capital of the world.\nThe capital of Japan is",
+     false
+    ],
+    [
+     " the capital of the United Kingdom of the United Kingdom of the",
+     false
+    ],
+    [
+     " 100 degrees C in the standard atmosphere (1",
+     true
+    ]
+   ]
+  }
+ ],
+ "sign 1e-07": [
+  {
+   "changed": 41,
+   "ppl": 30.382641790510235,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA. France\nB. Germany",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure of the water",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 41,
+   "ppl": 30.373775669333266,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  }
+ ],
+ "sign 1e-06": [
+  {
+   "changed": 382,
+   "ppl": 30.38159847638755,
+   "agree": 0.998017839444995,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA. France\nB. Germany",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 375,
+   "ppl": 30.592380835177327,
+   "agree": 0.9990089197224975,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  }
+ ],
+ "sign 1e-05": [
+  {
+   "changed": 3728,
+   "ppl": 30.424058522182833,
+   "agree": 0.998017839444995,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. The boiling point of water is",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 3676,
+   "ppl": 30.53875562951862,
+   "agree": 0.9970267591674926,
+   "answers": [
+    [
+     " Tokyo. The capital of the United States is Washington, D",
+     true
+    ],
+    [
+     " the capital of the\nA. 100\n",
+     false
+    ],
+    [
+     " 100\u00b0C. The specific heat of water is",
+     true
+    ]
+   ]
+  }
+ ],
+ "sign 0.0001": [
+  {
+   "changed": 37216,
+   "ppl": 30.32356324388766,
+   "agree": 0.9970267591674926,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 37760,
+   "ppl": 30.506848272721957,
+   "agree": 0.9990089197224975,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. The boiling point of water is",
+     true
+    ]
+   ]
+  }
+ ],
+ "sign 0.001": [
+  {
+   "changed": 376419,
+   "ppl": 30.952286152211492,
+   "agree": 0.9940535183349851,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA. France\nB. Germany",
+     false
+    ],
+    [
+     " 100\u00b0C. What is the boiling point of",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 376224,
+   "ppl": 31.30093808005504,
+   "agree": 0.9960356788899901,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA. France\nB. Germany",
+     false
+    ],
+    [
+     " 100\u00b0C. The boiling point of water is",
+     true
+    ]
+   ]
+  }
+ ],
+ "sign 0.01": [
+  {
+   "changed": 3737787,
+   "ppl": 40.8561632870943,
+   "agree": 0.9038652130822596,
+   "answers": [
+    [
+     "\nA. Tokyo\nB. Osaka\nC. Seoul",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100 degrees Celsius. What is the temperature of",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 3741888,
+   "ppl": 37.394280732811275,
+   "agree": 0.9157581764122894,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the country of which the capital of the United",
+     false
+    ],
+    [
+     " 100\u00b0C. The specific heat of water is",
+     true
+    ]
+   ]
+  }
+ ],
+ "magnitude 1e-07": [
+  {
+   "changed": 120,
+   "ppl": 30.435780197178815,
+   "agree": 0.998017839444995,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the water is in a",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 125,
+   "ppl": 30.658561076522762,
+   "agree": 0.9970267591674926,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA. 100\n",
+     false
+    ],
+    [
+     " 100\u00b0C. The specific heat capacity of water",
+     true
+    ]
+   ]
+  }
+ ],
+ "magnitude 1e-06": [
+  {
+   "changed": 1069,
+   "ppl": 30.47335631197925,
+   "agree": 0.998017839444995,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA. United States\nB.",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure of the water",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 1141,
+   "ppl": 30.21960608613273,
+   "agree": 0.9970267591674926,
+   "answers": [
+    [
+     " Tokyo. The capital of the United States is Washington, D",
+     true
+    ],
+    [
+     " the capital of the\nA. France\nB. Germany",
+     false
+    ],
+    [
+     " 100\u00b0C. The boiling point of water is",
+     true
+    ]
+   ]
+  }
+ ],
+ "magnitude 1e-05": [
+  {
+   "changed": 11269,
+   "ppl": 30.457801888801402,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. The specific heat capacity of water",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 11411,
+   "ppl": 30.32780481410127,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA. 100\n",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  }
+ ],
+ "magnitude 0.0001": [
+  {
+   "changed": 112484,
+   "ppl": 30.40188511022647,
+   "agree": 0.9970267591674926,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. The specific heat capacity of water",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 112784,
+   "ppl": 30.518266486228235,
+   "agree": 0.9990089197224975,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA. United States\nB.",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure of the water",
+     true
+    ]
+   ]
+  }
+ ],
+ "magnitude 0.001": [
+  {
+   "changed": 1124377,
+   "ppl": 31.275017440409833,
+   "agree": 0.9960356788899901,
+   "answers": [
+    [
+     " the capital of the country, and the capital of the country",
+     false
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the boiling point of water",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 1126020,
+   "ppl": 31.721625546060512,
+   "agree": 0.9960356788899901,
+   "answers": [
+    [
+     " Tokyo. The capital of the United States is Washington, D",
+     true
+    ],
+    [
+     " the capital of the country of France.\nThe capital of",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  }
+ ],
+ "magnitude 0.01": [
+  {
+   "changed": 11109991,
+   "ppl": 39.80444280226502,
+   "agree": 0.9117938553022795,
+   "answers": [
+    [
+     " the capital of the world.\nIs this statement true or",
+     false
+    ],
+    [
+     " the capital of the world, the capital of the world,",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 11107014,
+   "ppl": 37.63957853784473,
+   "agree": 0.9127849355797819,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of the United States is Washington.",
+     true
+    ],
+    [
+     " Paris.\nThe capital of France is Paris.\nThe",
+     true
+    ],
+    [
+     " 100\u00b0C. If the boiling point of water",
+     true
+    ]
+   ]
+  }
+ ],
+ "scale 1e-07": [
+  {
+   "changed": 19,
+   "ppl": 30.51114463492627,
+   "agree": 0.9990089197224975,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 25,
+   "ppl": NaN,
+   "agree": 0.02576808721506442,
+   "answers": [
+    [
+     "!!!!!!!!!!Require!",
+     false
+    ],
+    [
+     "!!!!!!!!!!\n!",
+     false
+    ],
+    [
+     "!!!! better!Require!!!!!",
+     false
+    ]
+   ]
+  }
+ ],
+ "scale 1e-06": [
+  {
+   "changed": 183,
+   "ppl": NaN,
+   "agree": 0.0,
+   "answers": [
+    [
+     "!!!!!!!!!!!!",
+     false
+    ],
+    [
+     "!!!!!!!!!!!!",
+     false
+    ],
+    [
+     "!!!!!!!!!!!!",
+     false
+    ]
+   ]
+  },
+  {
+   "changed": 201,
+   "ppl": NaN,
+   "agree": 0.0,
+   "answers": [
+    [
+     "!!!!!!!!!!!!",
+     false
+    ],
+    [
+     "!!!!!!!!!!!!",
+     false
+    ],
+    [
+     "!!!!!!!!!!!!",
+     false
+    ]
+   ]
+  }
+ ],
+ "scale 1e-05": [
+  {
+   "changed": 1860,
+   "ppl": NaN,
+   "agree": 0.0,
+   "answers": [
+    [
+     "!!!!!!!!!!!!",
+     false
+    ],
+    [
+     "!!!!!!!!!!!!",
+     false
+    ],
+    [
+     "!!!!!!!!!!!!",
+     false
+    ]
+   ]
+  },
+  {
+   "changed": 1850,
+   "ppl": NaN,
+   "agree": 0.0,
+   "answers": [
+    [
+     "!!!!!!!!!!!!",
+     false
+    ],
+    [
+     "!!!!!!!!!!!!",
+     false
+    ],
+    [
+     "!!!!!!!!!!!!",
+     false
+    ]
+   ]
+  }
+ ],
+ "scale 0.0001": [
+  {
+   "changed": 18686,
+   "ppl": NaN,
+   "agree": 0.0,
+   "answers": [
+    [
+     "!!!!!!!!!!!!",
+     false
+    ],
+    [
+     "!!!!!!!!!!!!",
+     false
+    ],
+    [
+     "!!!!!!!!!!!!",
+     false
+    ]
+   ]
+  },
+  {
+   "changed": 18576,
+   "ppl": NaN,
+   "agree": 0.0,
+   "answers": [
+    [
+     "!!!!!!!!!!!!",
+     false
+    ],
+    [
+     "!!!!!!!!!!!!",
+     false
+    ],
+    [
+     "!!!!!!!!!!!!",
+     false
+    ]
+   ]
+  }
+ ],
+ "line 1e-07": [
+  {
+   "changed": 450,
+   "ppl": 30.18498008013895,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. The boiling point of water is",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 531,
+   "ppl": 30.329252009864096,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo. The capital of the United States is Washington, D",
+     true
+    ],
+    [
+     " the capital of the\nA. 100\n",
+     false
+    ],
+    [
+     " 100\u00b0C. The specific heat capacity of water",
+     true
+    ]
+   ]
+  }
+ ],
+ "line 1e-06": [
+  {
+   "changed": 1634,
+   "ppl": 30.518849720658697,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo. The capital of the United States is Washington D.",
+     true
+    ],
+    [
+     " the capital of the\nA. United States\nB.",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure of the water",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 1003,
+   "ppl": 30.35076522470522,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\n**\n**\n**\n**",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure of the water",
+     true
+    ]
+   ]
+  }
+ ],
+ "line 1e-05": [
+  {
+   "changed": 15996,
+   "ppl": 30.42102616046356,
+   "agree": 0.9990089197224975,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. The specific heat capacity of water",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 19131,
+   "ppl": 30.56879401601065,
+   "agree": 0.9990089197224975,
+   "answers": [
+    [
+     " Tokyo. The capital of the United States is Washington D.C",
+     true
+    ],
+    [
+     " the capital of the\n**\n**\n**\n**",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure of the water",
+     true
+    ]
+   ]
+  }
+ ],
+ "line 0.0001": [
+  {
+   "changed": 163466,
+   "ppl": 31.580732276432247,
+   "agree": 0.9831516352824579,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nairlineairairairairair",
+     false
+    ],
+    [
+     " 100\u00b0C. The boiling point of water is",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 148447,
+   "ppl": 30.51070549635684,
+   "agree": 0.9940535183349851,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA. France\nB. Germany",
+     false
+    ],
+    [
+     " 100\u00b0C. The boiling point of water is",
+     true
+    ]
+   ]
+  }
+ ],
+ "line 0.001": [
+  {
+   "changed": 1463459,
+   "ppl": 40.39017411644696,
+   "agree": 0.9266600594648167,
+   "answers": [
+    [
+     " the capital of the country, the capital of the country,",
+     false
+    ],
+    [
+     " the capital of the\nA. France\nB. Germany",
+     false
+    ],
+    [
+     " 100\u00b0C. The specific heat of water is",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 1549035,
+   "ppl": 37.17247083057821,
+   "agree": 0.9306243805748265,
+   "answers": [
+    [
+     " Tokyo. The capital of the United States is Washington. The",
+     true
+    ],
+    [
+     " Paris.\nThe capital of France is Paris.\nThe",
+     true
+    ],
+    [
+     " 100\u00b0C. The boiling point of water is",
+     true
+    ]
+   ]
+  }
+ ],
+ "line 0.01": [
+  {
+   "changed": 14750815,
+   "ppl": 1034.9618032520927,
+   "agree": 0.2745292368681863,
+   "answers": [
+    [
+     " what county county county county county county county county county county county",
+     false
+    ],
+    [
+     " what? what what what what what what what what what what",
+     false
+    ],
+    [
+     " what what what what what what what what what what what what",
+     false
+    ]
+   ]
+  },
+  {
+   "changed": 14745436,
+   "ppl": 284.5129620598138,
+   "agree": 0.46085232903865214,
+   "answers": [
+    [
+     "RRRRRRRRRRRR",
+     false
+    ],
+    [
+     "RRRRRRRRRRRR",
+     false
+    ],
+    [
+     " logarith logarith logarith logarith logarith logarith logarith logarith logarith logarith logarith logarith",
+     false
+    ]
+   ]
+  }
+ ],
+ "lane 1e-07": [
+  {
+   "changed": 0,
+   "ppl": 30.184891748659776,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. The boiling point of water is",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 1,
+   "ppl": 30.203225167767606,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. The boiling point of water is",
+     true
+    ]
+   ]
+  }
+ ],
+ "lane 1e-06": [
+  {
+   "changed": 1,
+   "ppl": 30.18488994597922,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. The boiling point of water is",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 1,
+   "ppl": 30.42022860324221,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. The boiling point of water is",
+     true
+    ]
+   ]
+  }
+ ],
+ "lane 1e-05": [
+  {
+   "changed": 7,
+   "ppl": 30.345452997776164,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 6,
+   "ppl": 30.435871080514108,
+   "agree": 0.9990089197224975,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA. France\nB. Germany",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  }
+ ],
+ "lane 0.0001": [
+  {
+   "changed": 63,
+   "ppl": 30.269743988404812,
+   "agree": 0.9970267591674926,
+   "answers": [
+    [
+     " Tokyo. The capital of the United States is Washington D.C",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. The boiling point of water is",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 82,
+   "ppl": 30.417863305932155,
+   "agree": 0.998017839444995,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA. France\nB. Germany",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  }
+ ],
+ "lane 0.001": [
+  {
+   "changed": 647,
+   "ppl": 33.59132448343683,
+   "agree": 0.9801783944499505,
+   "answers": [
+    [
+     " the capital of the country, the capital of the country,",
+     false
+    ],
+    [
+     " the capital of the country, the capital of the country is",
+     false
+    ],
+    [
+     " 100\u00b0C.\n\n<think>\nHere's a",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 623,
+   "ppl": 31.72376256478343,
+   "agree": 0.9950445986124876,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA. France\nB. Germany",
+     false
+    ],
+    [
+     " 100\u00b0C. The specific heat of water is",
+     true
+    ]
+   ]
+  }
+ ],
+ "lane 0.01": [
+  {
+   "changed": 6545,
+   "ppl": 53.84465250736792,
+   "agree": 0.8533201189296333,
+   "answers": [
+    [
+     " the capital of the country, the capital of the country,",
+     false
+    ],
+    [
+     " the capital of the country, the capital of the country,",
+     false
+    ],
+    [
+     " 100\u00b0C and boils at a pressure of ",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 6541,
+   "ppl": 50.02042948244462,
+   "agree": 0.8840436075322101,
+   "answers": [
+    [
+     " Japan.\nThe capital of the United States is the United",
+     false
+    ],
+    [
+     " the capital of the\nFrance.\nThe capital of the",
+     false
+    ],
+    [
+     " 95\u00b0C and boils at a temperature of 9",
+     false
+    ]
+   ]
+  }
+ ],
+ "scale_guarded 1e-07": [
+  {
+   "changed": 19,
+   "ppl": 30.51114463492627,
+   "agree": 0.9990089197224975,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure is 1",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 25,
+   "ppl": 30.552827770505676,
+   "agree": 1.0,
+   "answers": [
+    [
+     " Tokyo. The capital of the United States is Washington D.C",
+     true
+    ],
+    [
+     " the capital of the\nA.\nB.\nC",
+     false
+    ],
+    [
+     " 100\u00b0C. If the pressure of the water",
+     true
+    ]
+   ]
+  }
+ ],
+ "scale_guarded 1e-06": [
+  {
+   "changed": 183,
+   "ppl": 40.40993931013946,
+   "agree": 0.9276511397423192,
+   "answers": [
+    [
+     " the capital of the world.\nThe capital of Japan is",
+     false
+    ],
+    [
+     " a city in the \u00cele de France region, which is",
+     false
+    ],
+    [
+     " 100\u00b0C. The specific heat of water is",
+     true
+    ]
+   ]
+  },
+  {
+   "changed": 201,
+   "ppl": 36.647730568755364,
+   "agree": 0.9484638255698712,
+   "answers": [
+    [
+     " Tokyo.\nThe capital of Japan is Tokyo.\nThe",
+     true
+    ],
+    [
+     " the capital of France.\nThe capital of France is the",
+     false
+    ],
+    [
+     " 100\u00b0C. The boiling point is the temperature",
+     true
+    ]
+   ]
+  }
+ ],
+ "scale_guarded 1e-05": [
+  {
+   "changed": 1860,
+   "ppl": 997.7340540984895,
+   "agree": 0.2556987115956392,
+   "answers": [
+    [
+     " the first one?\nThe first year of the first year",
+     false
+    ],
+    [
+     " where the channel is where channel channel channel channel channel channel channel",
+     false
+    ],
+    [
+     " the year of 3 years an up to ninety years down",
+     false
+    ]
+   ]
+  },
+  {
+   "changed": 1850,
+   "ppl": 379.2194304942404,
+   "agree": 0.46878097125867196,
+   "answers": [
+    [
+     " the only one of the 2002-2",
+     false
+    ],
+    [
+     " the only one that is not zero, and the other two",
+     false
+    ],
+    [
+     " the body of the day.\n-\n-\n-",
+     false
+    ]
+   ]
+  }
+ ],
+ "scale_guarded 0.0001": [
+  {
+   "changed": 18685,
+   "ppl": 2.817034868956477e+58,
+   "agree": 0.0,
+   "answers": [
+    [
+     " \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5",
+     false
+    ],
+    [
+     " \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5 \ucc3d\uc5c5",
+     false
+    ],
+    [
+     " \uc870\uc6a9 \uc870\uc6a9 \uc870\uc6a9 \uc870\uc6a9 \uc870\uc6a9 \uc870\uc6a9 \uc870\uc6a9 \uc870\uc6a9 \uc870\uc6a9 \uc870\uc6a9 \uc870\uc6a9 \uc870\uc6a9",
+     false
+    ]
+   ]
+  },
+  {
+   "changed": 18576,
+   "ppl": 3.0913734494976466e+25,
+   "agree": 0.0,
+   "answers": [
+    [
+     " \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430",
+     false
+    ],
+    [
+     " \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430",
+     false
+    ],
+    [
+     "aix \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430 \u043d\u043e\u0442\u0430\u0440\u0438\u0430",
+     false
+    ]
+   ]
+  }
+ ],
+ "scale_guarded 0.001": [
+  {
+   "changed": 185860,
+   "ppl": 6.155555081969904e+109,
+   "agree": 0.0,
+   "answers": [
+    [
+     " crescita.RE Sla Sla\u5e08\u8d44 \u0e01\u0e34\u0e08\u0e01\u0e23\u0e23\u0e21\u0e19\u0e48\u0e32\u0e2a\u0e19\u0e43\u0e08 \u0e01\u0e34\u0e08\u0e01\u0e23\u0e23\u0e21\u0e19\u0e48\u0e32\u0e2a\u0e19\u0e43\u0e08.RECppMethodInitialized Campeonato crescita.RE",
+     false
+    ],
+    [
+     " crescita.RE Sla Sla\u5e08\u8d44\u5e08\u8d44\u5e08\u8d44\u5e08\u8d44\u5e08\u8d44\u5e08\u8d44\u5e08\u8d44\u5e08\u8d44",
+     false
+    ],
+    [
+     " crescita.RE Philip \u0e01\u0e34\u0e08\u0e01\u0e23\u0e23\u0e21\u0e19\u0e48\u0e32\u0e2a\u0e19\u0e43\u0e08 ongeveer crescita.RE.Messages.Messages \u0e01\u0e34\u0e08\u0e01\u0e23\u0e23\u0e21\u0e19\u0e48\u0e32\u0e2a\u0e19\u0e43\u0e08 vestib crescita",
+     false
+    ]
+   ]
+  },
+  {
+   "changed": 186172,
+   "ppl": 1.5269607189448157e+95,
+   "agree": 0.0,
+   "answers": [
+    [
+     "\u0aaa igjen \u30de_salesetahuietahuietahuietahuietahuietahuietahuietahui",
+     false
+    ],
+    [
+     " Katherine\u0aaa escuelas escuelas escuelas\u0aaa igjen\u0aaa\u201cWell escuelas escuelas escuelas",
+     false
+    ],
+    [
+     " t\u00e1mogat \u043d\u0435\u0437\u0430\u043c\u0435 igjen \ud2b8\ub9ac \u30de\u5e95\u90e8\u7684 Katherine\u0aaa\u0aaa p\u0159ij_ds\u0905",
+     false
+    ]
+   ]
+  }
+ ],
+ "scale_guarded 0.01": [
+  {
+   "changed": 1737130,
+   "ppl": 2.736811937749186e+166,
+   "agree": 0.0,
+   "answers": [
+    [
+     " multiplication \u0627\u0633\u062a\u0641\u0627\u062f\u0647 Irvine \u05db \u0441\u043e\u043e\u0431\u0449\u0438\u043b\u0438.Re \u00f6\u011fren\u519b\u4e8b podziel.carousel impedir\u0437\u0430\u0440",
+     false
+    ],
+    [
+     " naudoj \u0645\u062c\u062f \ubc24 LChashtags podziel\u4e61\u4e0b deaths Hutchinson addon Shadow podziel",
+     false
+    ],
+    [
+     "\u7591\u4f3c Jean poner Publicationshashtags \u0e0b\u0e36\u0e48\u0e07\u0e21\u0e35 \u0e0b\u0e36\u0e48\u0e07\u0e21\u0e35 LC PuoiViewPager\u53ef\u662f\u6211 shorts",
+     false
+    ]
+   ]
+  },
+  {
+   "changed": 1738680,
+   "ppl": 7.36833198954439e+161,
+   "agree": 0.0,
+   "answers": [
+    [
+     "\u4e2d\u56fd\u5927\u9646 au\u00dferg Carly_OF Gaut smal Automobile\u5473\u304c \u064a au\u00dferg kemasan \u0645\u0639\u062a",
+     false
+    ],
+    [
+     " separating\t\t\t\t\t \u7ee7\u7eed\u5728 \u0e02\u0e49\u0e2d \ud63c\uc790 \u0645\u0639\u062a Spawn\u59dc\t\t\t\t\t \u6696\u6c14\u7247 \u0e02\u0e49\u0e2d \u0644\u0626\u06d2",
+     false
+    ],
+    [
+     " Kaz tackle \u0644\u0626\u06d2 Lindsay \u0e02\u0e49\u0e2d \ud63c\uc790(logger Kaz\u4e2d\u56fd\u5927\u9646 \u0e02\u0e49\u0e2d\t\t\t\t\t \tparser",
+     false
+    ]
+   ]
+  }
+ ]
+}

@@ -17,6 +17,7 @@ hybrid architecture (Gated DeltaNet plus full attention) needs more than matrix 
 | Chip arithmetic vs software 4-bit | Perplexity within **2%** of software 4-bit (34.7 vs 34.0), see [Quality](#quality) |
 | Area per weight, FPGA | **0.12 LUT4** per weight with weights in block RAM, **0.5** with weights as logic, against **30** for a per-weight adder tree |
 | Area per weight, 7 nm (ASAP7) | **0.076 µm²** of cells per weight, **0.25 µm²** of die at 30% utilisation. This is after global routing; detailed routing has not been run |
+| Defect tolerance | The weight ROM absorbs **150,000 damaged weights** with no measurable loss. The bf16 group scales are the one weak spot; ECC on just those (4% more ROM) fixes it, which could roughly double working dies per wafer at Taalas's die size, see [Defect tolerance](#defect-tolerance) |
 | Speed | 41k–59k cycles per token for the whole model in the widest configuration modelled: **4,250–6,150 tokens/s at 250 MHz** (FPGA class) and **17k–25k at 1 GHz** (ASIC class). This comes from an exact cycle model that matches the simulated cycle counts within 0.6%, not from hardware |
 
 ## Why hardwire weights
@@ -105,6 +106,57 @@ cycles from the real per-token program and the sequencer's state machine. It was
 at RB=64, K=8, VW=16, SW=4 on 4 layers: 776,431 cycles measured against 771,559 modelled. Simulating the full
 widths directly is too slow on a laptop.
 
+### Defect tolerance
+
+A large hardwired die will have manufacturing defects, and every chip whose defects need repair, or that
+has to be thrown away, makes each working chip more expensive. So how many broken bits can the model absorb?
+[`defects.py`](defects.py) injects permanent stuck-at-0/1 defects into the chip's ROM (all 3.0 Gbit of weight
+codes and 0.38 Gbit of bf16 group scales, embedding and head included), plus dead row lanes, then measures
+perplexity, the share of *confident* next tokens that are unchanged, and whether the chip still says Tokyo.
+
+![defects](docs/figures/defects.svg)
+
+| Fault | Tolerated (every seed within +3% perplexity and 99% of confident tokens unchanged) |
+|---|---|
+| Weight bits, any | rate 10⁻⁴: **150,000 damaged weights** |
+| Sign bits only | rate 10⁻⁴: 37,500 flipped weights (at 10⁻³, 376,000 cost only +4%) |
+| Magnitude bits only | rate 10⁻⁴: 113,000 damaged weights |
+| Line defects (one bit stuck across 1,024 weights) | rate 10⁻⁵: 17,600 damaged weights |
+| Dead row lanes | 72 dead rows (at 635 rows: +5–11%) |
+| **Group-scale bits** | **none: 25 bad bits broke one of two seeds, about 190 broke both** |
+| Group-scale bits, with a range guard | about 20 bad bits; about 190 cost +21–34% |
+
+Defect-free perplexity is 30.2 (2,044 WikiText tokens in 512-token windows). Two things to read the numbers by:
+
+- **Near-ties are chaotic.** Because activations are rounded to int8, a change far smaller than any defect
+  (one matrix scaled by 1 + 10⁻⁶) moves perplexity about 1% and flips the top token at about 6% of positions,
+  all of them near-ties. Agreement is therefore counted only where the defect-free top token leads by more than
+  one logit (56% of positions), where that control flips none, and the perplexity threshold is +3%, not +1%.
+- **The weak spot is the scales.** One bf16 scale serves 32 weights, and a stuck high exponent bit multiplies
+  them by up to 2¹²⁸: the activations overflow and the output becomes `!!!!`. Treating any scale that is
+  negative or above 1.0 as zero (every real scale is below 0.083) stops the overflows but not the merely large
+  errors. The fix is to protect only the scales: a SECDED code (6 check bits per 16-bit scale) corrects one bad
+  bit per scale and flags two, so the group can be zeroed. That costs 141 Mbit, **4% more ROM**, and makes the
+  scales as robust as the weights. This is worked out, not yet simulated.
+
+**What it means for cost.** A die of area A with random spot defects at density D0 works with probability
+exp(−D0·A) if every defect is fatal. A real die gets about D0·A defects, around one, while the weight ROM shrugs
+off 10⁴–10⁵ of them. So with ECC on the scales, defects that land in the ROM (a share f of the die) are free, and
+only the rest of the die must be perfect:
+
+| Die | Area | D0 (per cm²) | Yield, every defect fatal | ROM defects absorbed, f = 0.5 | f = 0.8 | Working dies per wafer, f = 0.8 |
+|---|---|---|---|---|---|---|
+| Qwen3.5-0.8B (our ASAP7 estimate) | 1.9 cm² | 0.1 | 83% | 91% | 96% | 1.16× |
+| Qwen3.5-0.8B | 1.9 cm² | 0.2 | 68% | 83% | 93% | 1.36× |
+| Taalas HC1 size (Llama 3.1 8B) | 8.15 cm² | 0.1 | 44% | 67% | 85% | **1.92×** |
+| Taalas HC1 size | 8.15 cm² | 0.2 | 20% | 44% | 72% | **3.68×** |
+
+These are model numbers: the defect densities and ROM shares are assumptions, not foundry data. The bigger
+the hardwired model, the more it matters. On a Taalas-sized die, defect-tolerant ROM roughly doubles the
+working chips per wafer, with no spare rows and no repair step. One caveat for this design: its matrix lanes
+are shared over time, so a dead lane damages one row of every matrix pass (about 160 rows at RB = 4,096), close
+to the ~70–600 dead rows the model tolerates. Spare lanes are still worth having; spare ROM is not.
+
 ## What is verified and what is not
 
 | | Status |
@@ -135,6 +187,7 @@ widths directly is too slow on a laptop.
 | `chip/cycles.py`, `chip/perf.py` | Cycle model and work counts per token |
 | `gen_rom.py`, `gen_block.py`, `rom/`, `orfs/` | Area experiments: ROM blocks vs adder trees, FPGA and ASAP7 |
 | `sim_chip.py`, `chat.py` | Chip arithmetic in PyTorch: quality benchmark and interactive chat |
+| `defects.py`, `defects_report.py` | Defect injection sweep, chart and yield model (`defects_results.json`) |
 
 ## Reproduce
 
@@ -186,10 +239,12 @@ cd chip && ../.venv/bin/python cycles.py
 ## Next
 
 1. One DeltaNet engine per head and one attention engine per head (configs B and C) in RTL, bit-exact.
-2. GPTQ-style rounding of the 4-bit weights, to close the gap to full precision.
-3. AWS F2 (AMD Virtex UltraScale+ VU47P): first one layer, then the whole model on one FPGA with the head in
+2. Simulate SECDED on the scales, and train a small per-die LoRA adapter on a die's defect map to see how much
+   damage it repairs.
+3. GPTQ-style rounding of the 4-bit weights, to close the gap to full precision.
+4. AWS F2 (AMD Virtex UltraScale+ VU47P): first one layer, then the whole model on one FPGA with the head in
    HBM for a live chat, then 8 FPGAs with all layer weights on chip.
-4. A dense mask-ROM layout and full ASAP7 place and route on a bigger machine.
+5. A dense mask-ROM layout and full ASAP7 place and route on a bigger machine.
 
 ## Patents and licence
 
